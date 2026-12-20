@@ -41,10 +41,4 @@ A proposta visual busca transmitir conscientização, cuidado, prevenção e res
 
 ## 🖇️ Links
 
-<<<<<<< HEAD
-Repositório: https://github.com/luancarlos13/Dezembro-Laranja
-=======
-Repositório: https://github.com/luancarlos13?tab=repositories
->>>>>>> 6100a343f591e6ac544badeb9d40585411ef09a0
-
 Deploy do Projeto: https://luancarlos13.github.io/Dezembro-Laranja/
