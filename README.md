@@ -40,7 +40,10 @@ O projeto utiliza o laranja e o branco como principais referências visuais, seg
 A proposta visual busca transmitir conscientização, cuidado, prevenção e responsabilidade com a saúde.
 
 ## 🖇️ Links
+<<<<<<< HEAD
 
 Repositório: https://github.com/luancarlos13/Dezembro-Laranja
 
 Deploy do Projeto: https://luancarlos13.github.io/Dezembro-Laranja/
+=======
+>>>>>>> 399c9a222e53198ff4f48f6b996606537d3422e8
